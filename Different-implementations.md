@@ -1,1 +1,0 @@
-Various implementations have been proposed and are described here.
