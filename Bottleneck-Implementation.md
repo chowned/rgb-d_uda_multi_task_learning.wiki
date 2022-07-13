@@ -1,2 +1,2 @@
 This method proved to be bad in the way we were testing, so we avoided further testing.
-It needs to be deleted.
+It needs to be deleted. Folder is [bottleneck](https://github.com/chowned/rgb-d_uda_multi_task_learning/tree/main/bottleneck)
